@@ -33,8 +33,9 @@ public class MonobehClass : MonoBehaviour
     [ContextMenu("Sorting Players")]
     private void SortPlayers()
     {
-        Tanks = AllPlayers.SortPlayersTanks().Item1; //Расширение
-        Damagers = AllPlayers.SortPlayersTanks().Item2; //Расширение
+        var cortagePlayers = AllPlayers.SortPlayers();
+        Tanks = cortagePlayers.Item1;
+        Damagers = cortagePlayers.Item2;
     }
 
     [ContextMenu("Clear Players")]

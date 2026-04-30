@@ -6,7 +6,7 @@ using UnityEditor;
 public static class LinqTest
 {
     //Расширение
-    public static (List<Player>, List<Player>) SortPlayersTanks(this List<Player> players)
+    public static (List<Player>, List<Player>) SortPlayers(this List<Player> players)
     {
         var result1 = players.Where(a => a.Health > a.Ammo)
         .OrderByDescending(a => a.Health)

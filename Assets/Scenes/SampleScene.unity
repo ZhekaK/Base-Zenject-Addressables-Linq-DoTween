@@ -735,106 +735,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 072268ddd5dd87a4ba59b1175129c0de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MonobehClass
-  AllPlayers:
-  - Health: 8
-    Ammo: 74
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 0
-    Ammo: 19
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 24
-    Ammo: 98
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 0
-    Ammo: 49
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 81
-    Ammo: 3
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 1
-    Ammo: 58
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 13
-    Ammo: 91
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 7
-    Ammo: 77
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 30
-    Ammo: 4
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 11
-    Ammo: 86
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 34
-    Ammo: 4
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 10
-    Ammo: 74
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 23
-    Ammo: 5
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 6
-    Ammo: 1
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 18
-    Ammo: 89
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  Tanks:
-  - Health: 81
-    Ammo: 3
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 34
-    Ammo: 4
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 30
-    Ammo: 4
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 23
-    Ammo: 5
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 6
-    Ammo: 1
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  Damagers:
-  - Health: 24
-    Ammo: 98
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 13
-    Ammo: 91
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 18
-    Ammo: 89
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 11
-    Ammo: 86
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 7
-    Ammo: 77
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 10
-    Ammo: 74
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 8
-    Ammo: 74
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 1
-    Ammo: 58
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 0
-    Ammo: 49
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  - Health: 0
-    Ammo: 19
-    ProjectileSpawnPoint: {x: 0.5, y: 0, z: 0}
-  SpawnPlayerCount: 15
+  AllPlayers: []
+  Tanks: []
+  Damagers: []
+  SpawnPlayerCount: 17
   Objects: []
   _spawnPoints:
   - {fileID: 486592733}
   - {fileID: 584710766}
   _objReference:
     m_AssetGUID: b77993749acfe7342a92aa387d92fee3
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_SubObjectGUID: 
+    m_EditorAssetChanged: 0
+  _objReference2:
+    m_AssetGUID: 
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_SubObjectGUID: 
+    m_EditorAssetChanged: 0
+  _objReference3:
+    m_AssetGUID: 
     m_SubObjectName: 
     m_SubObjectType: 
     m_SubObjectGUID: 
